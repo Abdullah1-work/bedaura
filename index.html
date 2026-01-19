@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BedAura - Cozy Bedsheets Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">BedAura</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#cart" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Soft. Stylish. Just for You.</h1>
+    <p>Premium bedsheets for every dream.</p>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2>Our Collections</h2>
+    <div class="filters">
+      <button onclick="filterProducts('all')">All</button>
+      <button onclick="filterProducts('single')">Single</button>
+      <button onclick="filterProducts('double')">Double</button>
+      <button onclick="filterProducts('kids')">Kids</button>
+    </div>
+    <div class="product-grid">
+      <div class="product single">
+        <img src="https://via.placeholder.com/200x200?text=Single+Sheet" alt="Single Sheet">
+        <h3>Single Bed Sheet</h3>
+        <p>$25</p>
+        <button onclick="addToCart('Single Bed Sheet', 25)">Add to Cart</button>
+      </div>
+      <div class="product double">
+        <img src="https://via.placeholder.com/200x200?text=Double+Sheet" alt="Double Sheet">
+        <h3>Double Bed Sheet</h3>
+        <p>$45</p>
+        <button onclick="addToCart('Double Bed Sheet', 45)">Add to Cart</button>
+      </div>
+      <div class="product kids">
+        <img src="https://via.placeholder.com/200x200?text=Kids+Sheet" alt="Kids Sheet">
+        <h3>Kids Bed Sheet</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Kids Bed Sheet', 20)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About BedAura</h2>
+    <p>At BedAura, we believe in comfort, style, and quality. Our bedsheets are made with premium fabrics and designed to make your sleep dreamy.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@bedaura.com</p>
+    <p>WhatsApp: +92 300 1234567</p>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 BedAura. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
